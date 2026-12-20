@@ -13,7 +13,7 @@ Conversas, código, arquivos e automações em um só lugar.</p>
 
 <p>
   <img src="https://img.shields.io/badge/Windows-10%2F11-0078D4?style=flat-square&logo=windows11&logoColor=white" alt="Windows 10/11">
-  <img src="https://img.shields.io/badge/Vers%C3%A3o-1.1.0-7C3AED?style=flat-square" alt="Versão 1.1.0">
+  <img src="https://img.shields.io/badge/Vers%C3%A3o-1.2.0-7C3AED?style=flat-square" alt="Versão 1.2.0">
   <img src="https://img.shields.io/badge/Tamanho-112%2C1_MB-374151?style=flat-square" alt="112,1 MB">
 </p>
 
@@ -29,6 +29,7 @@ Conversas, código, arquivos e automações em um só lugar.</p>
 - Manter o contexto das conversas com memória
 - Pesquisar na web, ler documentos e controlar o Windows com a sua aprovação
 - Analisar programas com ferramentas de engenharia reversa
+- Ver o estado do PC, controlar a música e saber qual jogo está aberto
 
 ## Como instalar
 
@@ -53,8 +54,8 @@ O instalador oficial é publicado somente neste repositório.
 | Item | Valor |
 | --- | --- |
 | Arquivo | `VENUS-IA-Setup.exe` |
-| Tamanho | 117.526.867 bytes (112,1 MB) |
-| SHA-256 | `C66F45F4E753D0DCAA171D48F298B2FE605067BAF88B9243DA37AF338B39DC82` |
+| Tamanho | 117.529.939 bytes (112,1 MB) |
+| SHA-256 | `912887C46419F9C9CDA2283687119511317DF2692570B810BDB4364A5D06AF12` |
 
 ## Aviso do Windows
 
