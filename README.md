@@ -13,8 +13,8 @@ Conversas, código, arquivos e automações em um só lugar.</p>
 
 <p>
   <img src="https://img.shields.io/badge/Windows-10%2F11-0078D4?style=flat-square&logo=windows11&logoColor=white" alt="Windows 10/11">
-  <img src="https://img.shields.io/badge/Vers%C3%A3o-1.3.0-7C3AED?style=flat-square" alt="Versão 1.3.0">
-  <img src="https://img.shields.io/badge/Tamanho-112%2C5_MB-374151?style=flat-square" alt="112,5 MB">
+  <img src="https://img.shields.io/badge/Vers%C3%A3o-1.4.0-7C3AED?style=flat-square" alt="Versão 1.4.0">
+  <img src="https://img.shields.io/badge/Tamanho-112%2C7_MB-374151?style=flat-square" alt="112,7 MB">
 </p>
 
 </div>
@@ -27,7 +27,8 @@ Conversas, código, arquivos e automações em um só lugar.</p>
 - Trabalhar com código, arquivos e projetos
 - Criar projetos completos só conversando: sites, sistemas com banco de dados, aplicativos para Android e iPhone e programas para Windows, Linux e macOS
 - Executar ferramentas e automações
-- Manter o contexto das conversas com memória
+- Conversar por voz dentro do chat, com palavra de ativação opcional
+- Manter o contexto das conversas com uma memória que você vê, corrige e apaga
 - Pesquisar na web, ler documentos e controlar o Windows com a sua aprovação
 - Analisar programas com ferramentas de engenharia reversa
 - Ver o estado do PC, controlar a música e saber qual jogo está aberto
@@ -45,6 +46,17 @@ Não há tela separada: peça em palavras simples e acompanhe na conversa.
 | “volte para a versão 2”, “tire do ar”, “continue” | Faz na hora |
 
 Aplicativos móveis são compilados na sua conta do GitHub, dentro da cota gratuita. A versão para iPhone sai para o simulador: instalar em um aparelho exige a conta de desenvolvedor da Apple.
+
+## Voz e memória
+
+| Você diz | O VENUS faz |
+| --- | --- |
+| “lembre que prefiro respostas curtas” | Guarda e passa a responder assim |
+| “o que você lembra sobre a Loja Fácil?” | Mostra o que sabe daquele projeto |
+| “esqueça onde eu moro” | Apaga também das conversas antigas guardadas na memória |
+| “amanhã preciso continuar o projeto” | Oferece registrar a tarefa e só anota se você confirmar |
+
+O botão de ondas ao lado do microfone abre a conversa por voz; falar por cima interrompe a resposta. Nenhuma gravação é guardada. Com uma chave do Groq salva, o áudio do que você fala é enviado ao Groq, e a tela avisa; para manter tudo no computador, ligue **Entender a fala só neste computador** em Ajustes, Respostas e voz.
 
 ## Como instalar
 
@@ -69,8 +81,8 @@ O instalador oficial é publicado somente neste repositório.
 | Item | Valor |
 | --- | --- |
 | Arquivo | `VENUS-IA-Setup.exe` |
-| Tamanho | 117.918.035 bytes (112,5 MB) |
-| SHA-256 | `62D9DADAB8ECEFE0CED6FB83EC9104E74958A1DEE68B381BE326C16E766B7785` |
+| Tamanho | 118.163.283 bytes (112,7 MB) |
+| SHA-256 | `7112340BB3B1171DE5C61E76FD2B104FA4D43B1E722A6EF2FAD2D88F20C582D6` |
 
 ## Aviso do Windows
 
