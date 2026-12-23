@@ -13,8 +13,8 @@ Conversas, código, arquivos e automações em um só lugar.</p>
 
 <p>
   <img src="https://img.shields.io/badge/Windows-10%2F11-0078D4?style=flat-square&logo=windows11&logoColor=white" alt="Windows 10/11">
-  <img src="https://img.shields.io/badge/Vers%C3%A3o-1.2.0-7C3AED?style=flat-square" alt="Versão 1.2.0">
-  <img src="https://img.shields.io/badge/Tamanho-112%2C1_MB-374151?style=flat-square" alt="112,1 MB">
+  <img src="https://img.shields.io/badge/Vers%C3%A3o-1.3.0-7C3AED?style=flat-square" alt="Versão 1.3.0">
+  <img src="https://img.shields.io/badge/Tamanho-112%2C5_MB-374151?style=flat-square" alt="112,5 MB">
 </p>
 
 </div>
@@ -25,11 +25,26 @@ Conversas, código, arquivos e automações em um só lugar.</p>
 
 - Conversar com modelos de IA locais ou na nuvem
 - Trabalhar com código, arquivos e projetos
+- Criar projetos completos só conversando: sites, sistemas com banco de dados, aplicativos para Android e iPhone e programas para Windows, Linux e macOS
 - Executar ferramentas e automações
 - Manter o contexto das conversas com memória
 - Pesquisar na web, ler documentos e controlar o Windows com a sua aprovação
 - Analisar programas com ferramentas de engenharia reversa
 - Ver o estado do PC, controlar a música e saber qual jogo está aberto
+
+## Projetos pelo chat
+
+Não há tela separada: peça em palavras simples e acompanhe na conversa.
+
+| Você diz | O VENUS faz |
+| --- | --- |
+| “crie um site para minha padaria e me mande o link” | Cria, confere no navegador, publica de graça e entrega o endereço |
+| “crie um aplicativo Android para controlar gastos” | Gera APK e pacote da Play Store e abre o app em um emulador |
+| “crie um programa para Windows que organiza uma pasta” | Compila, testa a janela e gera EXE e instalador MSI |
+| “o botão ficou feio, deixe maior” | Muda, testa de novo e guarda a versão anterior |
+| “volte para a versão 2”, “tire do ar”, “continue” | Faz na hora |
+
+Aplicativos móveis são compilados na sua conta do GitHub, dentro da cota gratuita. A versão para iPhone sai para o simulador: instalar em um aparelho exige a conta de desenvolvedor da Apple.
 
 ## Como instalar
 
@@ -54,8 +69,8 @@ O instalador oficial é publicado somente neste repositório.
 | Item | Valor |
 | --- | --- |
 | Arquivo | `VENUS-IA-Setup.exe` |
-| Tamanho | 117.529.939 bytes (112,1 MB) |
-| SHA-256 | `912887C46419F9C9CDA2283687119511317DF2692570B810BDB4364A5D06AF12` |
+| Tamanho | 117.918.035 bytes (112,5 MB) |
+| SHA-256 | `62D9DADAB8ECEFE0CED6FB83EC9104E74958A1DEE68B381BE326C16E766B7785` |
 
 ## Aviso do Windows
 
