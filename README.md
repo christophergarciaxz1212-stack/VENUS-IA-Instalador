@@ -13,8 +13,8 @@ Conversas, código, arquivos e automações em um só lugar.</p>
 
 <p>
   <img src="https://img.shields.io/badge/Windows-10%2F11-0078D4?style=flat-square&logo=windows11&logoColor=white" alt="Windows 10/11">
-  <img src="https://img.shields.io/badge/Vers%C3%A3o-1.4.0-7C3AED?style=flat-square" alt="Versão 1.4.0">
-  <img src="https://img.shields.io/badge/Tamanho-112%2C7_MB-374151?style=flat-square" alt="112,7 MB">
+  <img src="https://img.shields.io/badge/Vers%C3%A3o-1.5.0-7C3AED?style=flat-square" alt="Versão 1.5.0">
+  <img src="https://img.shields.io/badge/Tamanho-114%2C4_MB-374151?style=flat-square" alt="114,4 MB">
 </p>
 
 </div>
@@ -46,6 +46,18 @@ Não há tela separada: peça em palavras simples e acompanhe na conversa.
 | “volte para a versão 2”, “tire do ar”, “continue” | Faz na hora |
 
 Aplicativos móveis são compilados na sua conta do GitHub, dentro da cota gratuita. A versão para iPhone sai para o simulador: instalar em um aparelho exige a conta de desenvolvedor da Apple.
+
+## Modo agente
+
+| Você diz | O VENUS faz |
+| --- | --- |
+| “corrija o erro nesta pasta” | Procura, lê, altera só o necessário e testa |
+| `/plano adicionar login` | Estuda e entrega um plano, sem mudar nada |
+| `/revisar` | Procura problemas no que ainda não foi salvo no git |
+| `/desfazer` | Volta os arquivos do último pedido |
+| `@arquivo` | Junta o arquivo ao pedido |
+
+`/ajuda` mostra todos os comandos. O mesmo agente roda no terminal, dentro da pasta do VENUS, com `uv run jarvis code`.
 
 ## Voz e memória
 
@@ -81,8 +93,8 @@ O instalador oficial é publicado somente neste repositório.
 | Item | Valor |
 | --- | --- |
 | Arquivo | `VENUS-IA-Setup.exe` |
-| Tamanho | 118.163.283 bytes (112,7 MB) |
-| SHA-256 | `7112340BB3B1171DE5C61E76FD2B104FA4D43B1E722A6EF2FAD2D88F20C582D6` |
+| Tamanho | 119.919.443 bytes (114,4 MB) |
+| SHA-256 | `691471C41B381FA2703C9D2FF36FB92EDC2795356DB4CF0122F4CD5CEEE0B191` |
 
 ## Aviso do Windows
 
